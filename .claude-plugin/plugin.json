@@ -1,0 +1,21 @@
+{
+  "name": "fable-orchestration",
+  "version": "0.1.0",
+  "description": "Cost-aware Fable orchestration for Claude Code: the main Fable 5 session stays architect, orchestrator and final judge, delegating discovery to a read-only Haiku explorer and bounded implementation and verification to Sonnet 5 workers, with hook-enforced verification gates for material changes.",
+  "author": {
+    "name": "Jose Ivan Zaragoza Martinez",
+    "email": "joseivanzm120@gmail.com",
+    "url": "https://github.com/jose2505207-eng"
+  },
+  "homepage": "https://github.com/jose2505207-eng/fable-orchestration",
+  "repository": "https://github.com/jose2505207-eng/fable-orchestration",
+  "license": "Apache-2.0",
+  "keywords": [
+    "orchestration",
+    "subagents",
+    "verification",
+    "workflow",
+    "cost-aware",
+    "multi-agent"
+  ]
+}

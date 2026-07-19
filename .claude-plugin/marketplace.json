@@ -1,0 +1,28 @@
+{
+  "name": "fable-orchestration-marketplace",
+  "description": "Marketplace distributing the fable-orchestration plugin: an orchestrator-worker-verifier development workflow for Claude Code.",
+  "owner": {
+    "name": "Jose Ivan Zaragoza Martinez",
+    "email": "joseivanzm120@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "fable-orchestration",
+      "source": "./",
+      "description": "Cost-aware Fable orchestration with Haiku exploration and Sonnet 5 implementation and verification, enforced by deterministic validation hooks.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jose Ivan Zaragoza Martinez"
+      },
+      "homepage": "https://github.com/jose2505207-eng/fable-orchestration",
+      "repository": "https://github.com/jose2505207-eng/fable-orchestration",
+      "license": "Apache-2.0",
+      "category": "workflow",
+      "tags": [
+        "orchestration",
+        "verification",
+        "subagents"
+      ]
+    }
+  ]
+}
